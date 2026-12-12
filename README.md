@@ -29,7 +29,7 @@ What I'm Focused On
 
 Connect With Me
 
-- LinkedIn: "Maruf Ahmed Mazarbhuiya" (https://www.linkedin.com/in/maruf-ahmed-mazarbhuiya-2216683ba/)
+- LinkedIn: "Maruf Ahmed Mazarbhuiya" (https://www.linkedin.com/in/maruf-ahmed-mazarbhuiya/)
 - GitHub: "maruf-772004" (https://github.com/maruf-772004)
 
 ---
