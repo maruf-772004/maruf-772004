@@ -2,7 +2,7 @@ Hi, I'm Maruf Ahmed Mazarbhuiya 👋
 
 Full-Stack Developer | Android Developer | B.Tech Computer Science & Engineering Student
 
-I'm Maruf Ahmed Mazarbhuiya, a Computer Science and Engineering student at Lloyd Institute of Engineering & Technology (LIET), affiliated with Dr. A.P.J. Abdul Kalam Technical University (AKTU).
+I'm Maruf Ahmed Mazarbhuiya, a Computer Science and Engineering student at Lloyd Institute of Management & Technology (LIMT), affiliated with Dr. A.P.J. Abdul Kalam Technical University (AKTU).
 
 I'm a developer passionate about building practical, scalable, and user-friendly software solutions. My interests include full-stack web development, Android application development, backend engineering, database management, and emerging technologies.
 
@@ -12,7 +12,7 @@ I'm a developer passionate about building practical, scalable, and user-friendly
 
 👨‍💻 About Me
 
-- 🎓 Pursuing B.Tech in Computer Science & Engineering at LIET, AKTU.
+- 🎓 Pursuing B.Tech in Computer Science & Engineering at LIMT, AKTU.
 - 💻 Interested in Full-Stack Web Development and Software Engineering.
 - 📱 Building Android applications and voice-enabled applications.
 - ⚙️ Experienced with modern frontend technologies and backend development.
